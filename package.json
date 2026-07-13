@@ -1,7 +1,7 @@
 {
   "name": "it-portfolio",
   "version": "1.0.0",
-  "homepage": "https://Albertvelasco.github.io/my-portfolio",
+  "homepage": "https://Albertvelasco.github.io/portfolio",
   "private": true,
   "scripts": {
     "start": "vite",
